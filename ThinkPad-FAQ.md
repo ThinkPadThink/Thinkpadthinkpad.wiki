@@ -510,7 +510,11 @@ X-Series: x60t, x201, x220 IPS
 ## Полезные ссылки:
 
 [ThinkPad Wiki](http://www.thinkwiki.org/wiki/ThinkWiki);
+
 [Reddit ThinkPad](https://www.reddit.com/r/thinkpad/);
+
 [InstallGentoo](https://wiki.installgentoo.com/index.php/ThinkPad);
+
 [Проверка комплектации и гарантии](http://support.lenovo.com/ru/ru/partslookup);
+
 [Гайды по разборке и обслуживанию](https://www.lenovoservicetraining.com/index.php?option=com_hwdmediashare&view=category&id=152&param=TGVuZyw1)
